@@ -1,0 +1,559 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Gasoek+One&family=Noto+Sans+KR:wght@100..900&display=swap');
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  font-family: "Noto Sans KR", sans-serif;
+  /* overflow-y: hidden; */
+}
+/* 미리 만들어 두는 블록 */
+.bk {
+  display: block;
+}
+
+/* 박스 기본 설정 */
+div {
+  width: 100%;
+  display: block;
+}
+
+.Tool_box {
+  height: 100vh;
+  width: auto;
+
+  background-color: rgb(249 250 251 / var(--tw-bg-opacity, 1));
+
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+}
+
+/* 상단부 조정 */
+.TOP {
+  width: 90%;
+  padding-top: 2rem;
+  padding-bottom: 1.25rem;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+.TIT_top {
+  margin-bottom: 0;
+  font-size: 25px;
+  margin: 0;
+}
+.h1 {
+  margin-bottom: 0;
+  font-size: 20px;
+}
+
+p {
+  font-size: 0.825rem;
+  color: gray;
+  opacity: 1;
+  margin-top: 0.5rem;
+  margin-block-start: 1em;
+  margin-block-end: 1em;
+  font-size: 14px;
+}
+.text_1 {
+  width: fit-content;
+  font-size: 14px;
+}
+#datecs {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+  --tw-border-opacity: 1;
+  border-color: rgb(229 231 235 / var(--tw-border-opacity, 1));
+  border-width: 1px;
+  border-radius: 1rem;
+  max-width: 20rem;
+  margin-top: 0.5rem;
+  font-size: 14px;
+  border-radius: 10px;
+  height: 0;
+  width: 160px;
+  border-inline-end: var(--tw-bg-opacity);
+  border-inline-start: var(--tw-bg-opacity);
+  border-inline-end-width: var(--tw-bg-opacity);
+  border: 1px solid transparent;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+/* 2번째 단락 */
+.default1 {
+  display: flex;
+  flex-direction: column;
+  padding-top: 0;
+  border: 1px solid #80808024 ;
+  /* box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); */
+}
+.fz14 {
+  font-size: 14px;
+}
+.PCV {
+  border: 1px solid transparent;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  width: 50%;
+  padding: 0.8rem;
+  right: 0;
+  display: block;
+}
+
+#PCV1 {
+  border: 1px solid transparent;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  width: 90%;
+  padding: 0.8rem;
+}
+#PCV2 {
+  border: 1px solid transparent;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  width: 90%;
+  padding: 0.8rem;
+}
+#PCV3 {
+  border: 1px solid transparent;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  width: 90%;
+  padding: 0.8rem;
+}
+#PCV15 {
+  border: 1px solid transparent;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  width: 90%;
+  padding: 0.8rem;
+}
+
+/* 회중 봉사 */
+.h2 {
+  font-size: 17px;
+  margin-bottom: 1rem;
+  color: darkgreen;
+  display: block;
+  width: 7rem;
+}
+.h2_2 {
+  color: rgb(57, 21, 90);
+}
+
+.boxcs2 {
+  display: block; /* 부드러운 변화 */
+}
+
+/* 전체적인 span 설정 */
+.spantxt {
+  font-weight: 500;
+  font-size: 14px;
+  color: #4a4a4a;
+  align-items: center;
+  margin-left: 10px;
+}
+.cusradio {
+  width: 85px;
+  margin-left: 20px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+}
+/* 라디오 박스 디자인 */
+.rdb1 {
+  width: 110px;
+  height: 30px;
+  display: block;
+  font-size: 14px;
+  margin-bottom: 3px;
+  background-color: white;
+  border-radius: 10px;
+  border: 1px solid gray;
+  transition: all 0.2s ease;
+  text-align: center;
+  line-height: 30px;
+  border: 1px solid transparent;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+/* 각각 의 버튼 */
+.r1:hover {
+  background-color: gray;
+}
+.r2:hover {
+  background-color: gray;
+}
+.r11 {
+  transform: translate(-10px, 0px);
+}
+.r1 {
+  transform: translate(-10px, 0px);
+}
+/* 순회구 */
+.r11:hover {
+  background-color: gray;
+}
+.r22:hover {
+  background-color: gray;
+}
+/* on들어갈시 색상 변경 */
+#Hx.on + .r2 {
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1));
+  color: white;
+  border: 1px solid transparent;
+}
+#Hv.on + .r1 {
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1));
+  color: white;
+  border: 1px solid transparent;
+}
+.r2 {
+  transform: translate(-10px, 0px);
+}
+/* 순회구 */
+.r22 {
+  transform: translate(-10px, 0px);
+}
+/* on들어갈시 색상 변경 */
+#Hcx.on + .r22 {
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1));
+  color: white;
+  border: 1px solid transparent;
+}
+#Hcv.on + .r11 {
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1));
+  color: white;
+  border: 1px solid transparent;
+}
+.btb {
+  display: flex;
+  align-items: center;
+}
+/* 참여여부에 따른 내용 변경 */
+/* #TXTreturn1.on{
+    display: none;
+} */
+.pmsize {
+  width: 90%;
+  justify-content: space-between;
+  display: flex;
+  align-items: center;
+  border-radius: 10px;
+  background-color: rgba(147, 175, 148, 0.575);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+.header {
+  display: flex;
+  width: 100%;
+  align-items: center;
+}
+#Hv {
+  width: 70px;
+  display: none;
+}
+#Hx {
+  width: 70px;
+  display: none;
+}
+#Hcv {
+  width: 70px;
+  display: none;
+}
+#Hcx {
+  width: 70px;
+  display: none;
+}
+/* 색상 고정 */
+
+/* 참가 버튼 디자인 */
+.btncs1 {
+  border-radius: 10px;
+  border: 1px solid transparent;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+.btncs1:hover {
+  background-color: rgba(0, 0, 0, 0.178);
+}
+.btncs1:active {
+  outline: none;
+  /* 버튼 주변으로 사용 중인 초록색 빛이 퍼짐 */
+  box-shadow: 0 0 0 4px rgba(147, 175, 148, 0.3);
+}
+
+/*  */
+/* 순회구 봉사 */
+.psz2 {
+  background-color: rgba(156, 117, 193, 0.393);
+}
+/* 지하철 봉사 */
+.h2_3 {
+  color: rgb(55, 50, 119);
+}
+
+.psz3 {
+  background-color: rgba(110, 102, 226, 0.348);
+}
+
+/* ------경험담 유형------ */
+.h2_3 {
+  color: rgb(21, 39, 90);
+}
+.toggle-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.cus-toggle {
+  display: inline-block;
+  white-space: nowrap;
+}
+.boxcs22 {
+  display: block;
+  /* margin-left: 10px; */
+  padding: 10px 10px;
+  border-radius: 10px;
+  border: 1px solid #00000080;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  background-color: white;
+  font-size: 14px;
+  width: auto;
+  height: 17px;
+  text-align: center;
+  display: inline-block;
+  line-height: 1;
+  text-align: center;
+  /* box-sizing: border-box */
+  justify-content: center;
+}
+
+.boxcs22:hover {
+  background-color: gray;
+}
+
+.chkbox_cs1 {
+  display: none;
+}
+/* -------------- */
+/* 체크 박스 Hover 디자인 */
+#chkA.on + .boxcs22 {
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1));
+  color: white;
+  border: 1px solid transparent;
+}
+#chkB.on + .boxcs22 {
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1));
+  color: white;
+  border: 1px solid transparent;
+}
+#chkC.on + .boxcs22 {
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1));
+  color: white;
+  border: 1px solid transparent;
+}
+#chkD.on + .boxcs22 {
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1));
+  color: white;
+  border: 1px solid transparent;
+}
+#chkE.on + .boxcs22 {
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1));
+  color: white;
+  border: 1px solid transparent;
+}
+#chkF.on + .boxcs22 {
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1));
+  color: white;
+  border: 1px solid transparent;
+}
+#chkG.on + .boxcs22 {
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1));
+  color: white;
+  border: 1px solid transparent;
+}
+#chkH.on + .boxcs22 {
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1));
+  color: white;
+  border: 1px solid transparent;
+}
+#chkI.on + .boxcs22 {
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1));
+  color: white;
+  border: 1px solid transparent;
+}
+#chkJ.on + .boxcs22 {
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1));
+  color: white;
+  border: 1px solid transparent;
+}
+
+/* **************************** */
+/* 경험담 종류   */
+.boxcs2_3 {
+  display: flex;
+  align-items: center; /* 수직 가운데 정렬 */
+  width: 97%; /* 가로 꽉 차게 */
+  min-height: 20px; /* 최소 높이 */
+  padding: 12px 0px;
+  padding-left: 10px;
+
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+
+  white-space: normal; /* 긴 문장 줄바꿈 허용 */
+  word-break: keep-all; /* 한글 단어 단위 줄바꿈 */
+  line-height: 1.6; /* 가독성 있는 행간 */
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 14px;
+}
+.boxcs2_4 {
+  display: flex;
+  align-items: center; /* 수직 가운데 정렬 */
+  width: 95%; /* 가로 꽉 차게 */
+  min-height: 20px; /* 최소 높이 */
+  padding: 12px 0px;
+  padding-left: 10px;
+
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+
+  white-space: normal; /* 긴 문장 줄바꿈 허용 */
+  word-break: keep-all; /* 한글 단어 단위 줄바꿈 */
+  line-height: 1.6; /* 가독성 있는 행간 */
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 14px;
+}
+
+
+.vertical-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+.vertical-layout input[type="checkbox"] {
+  display: none;
+}
+.boxcs2_3:hover {
+  background-color: gray;
+}
+/* 경험담 유형 on여부 */
+#chk1.on + .boxcs2_3 {
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1));
+  color: white;
+  border: 1px solid transparent;
+}
+#chk2.on + .boxcs2_3 {
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1));
+  color: white;
+  border: 1px solid transparent;
+}
+#chk3.on + .boxcs2_3 {
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1));
+  color: white;
+  border: 1px solid transparent;
+}
+#chk4.on + .boxcs2_3 {
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1));
+  color: white;
+  border: 1px solid transparent;
+}
+#chk5.on + .boxcs2_3 {
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1));
+  color: white;
+  border: 1px solid transparent;
+}
+#chk6.on + .boxcs2_3 {
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1));
+  color: white;
+  border: 1px solid transparent;
+}
+#chk7.on + .boxcs2_3 {
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1));
+  color: white;
+  border: 1px solid transparent;
+}
+.sts{
+    color: #643b00;
+}
+/* 경험담 내용 */
+#newExperience{
+    font-family: "Noto Sans KR", sans-serif;
+}
+.TEXTsotory{
+    color: #64004e;
+}
+
+.boxcs2_5 {
+  display: flex;
+  align-items: center; /* 수직 가운데 정렬 */
+  width: 97%; /* 가로 꽉 차게 */
+  min-height: 20px; /* 최소 높이 */
+  padding: 12px 0px;
+  padding-left: 10px;
+
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+
+  white-space: normal; /* 긴 문장 줄바꿈 허용 */
+  word-break: keep-all; /* 한글 단어 단위 줄바꿈 */
+  line-height: 1.6; /* 가독성 있는 행간 */
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 14px;
+}
+
+/* 제출하기 */
+footer{
+    width: auto;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+
+}
+
+#submitBtn{
+    display: inline-flex;
+    width: 60%;
+    min-height: 60px;
+    text-align: center;
+    align-items: center;
+    box-sizing: border-box;
+    justify-content: center;
+    font-size: 20px;
+    border-radius: 1rem;
+    background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1));
+    color: white;
+    margin-bottom: 50px;
+    margin-top: 20px;
+}
+
+.submit-btn {
+  /* ... 기존 스타일 ... */
+  transition: all 0.1s ease-out; /* [중요] 반응 속도를 빠르게 해야 쫀득함 */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* 평소 바깥 그림자 */
+  backface-visibility: hidden; /* 크기 변할 때 글자 떨림 방지 */
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px); /* 살짝 위로 이동 */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); /* 그림자 더 짙게 */
+}
+
+.submit-btn:active {
+  /* 1. 작아지는 효과 */
+  transform: scale(0.96) translateY(1px); /* 4% 작아지고, 살짝 아래로 */
+
+  /* 2. 그림자 효과 변경 */
+  /* 바깥 그림자를 줄이거나 제거하고, 안쪽 그림자(inset)를 주어 푹 들어간 느낌 연출 */
+  box-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.15); 
+  
+  /* 배경색을 살짝 어둡게 (선택 사항, 세이지 그린 버튼용) */
+  background-color: rgba(127, 155, 128, 1);
+}
